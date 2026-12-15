@@ -1,0 +1,7 @@
+pdfplumber
+nltk
+scikit-learn
+ipywidgets
+pytesseract
+pdf2image
+pandas
